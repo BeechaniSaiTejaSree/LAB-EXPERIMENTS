@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+ 
+/* Flexbox Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #12233b;
+    color: white;
+    padding: 15px 25px;
+}
+.header nav {
+    display: flex;
+    gap: 20px;
+}
+.header a {
+    color: white;
+    text-decoration: none;
+}
+ 
+/* Grid Page Layout */
+.layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+.sidebar {
+    background-color: #eaf1f8;
+    padding: 20px;
+}
+ 
+/* Grid Course Cards */
+.course-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.card {
+    background-color: steelblue;
+    color: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 10px;
+}
+ 
+/* Responsive Design */
+@media (max-width: 700px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+    .header {
+        flex-wrap: wrap;
+    }
+    .header nav {
+        flex-wrap: wrap;
+    }
+}

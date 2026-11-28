@@ -1,0 +1,79 @@
+li:first-child {
+    color: red;
+}
+li:nth-child(2) {
+    color: blue;
+}
+li:nth-child(3) {
+    color: green;
+}
+
+body {
+    font-family: Arial;
+    margin: 30px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+
+button {
+    background-color: green;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+
+button:hover {
+    background-color: orange;
+    cursor: pointer;
+}
+
+
+button:active {
+    background-color: red;
+    transform: scale(0.95);
+}
+
+
+input:focus {
+    border: 2px solid blue;
+    outline: 2px solid lightblue;
+    background-color: #eef5ff;
+}
+
+
+input[type="checkbox"]:checked {
+    accent-color: green;
+}
+
+
+input:disabled {
+    background-color: lightgray;
+    cursor: not-allowed;
+}
+
+
+input:required {
+    border: 2px solid orange;
+}
+
+
+input:valid {
+    border: 2px solid green;
+}
+
+
+input:invalid {
+    border: 2px solid red;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+}
+

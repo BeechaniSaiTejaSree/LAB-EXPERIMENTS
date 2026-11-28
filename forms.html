@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Registration Form</title>
+	<style>
+		body { margin: 24px; font-family: Arial, sans-serif; color: #222; }
+		.card { max-width: 500px; padding: 24px; border: 1px solid #ccc; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin: auto; }
+		h1 { margin-bottom: 8px; }
+		.intro { margin-bottom: 20px; }
+		.field { margin-bottom: 14px; }
+		label, legend { display: block; margin-bottom: 6px; }
+		input, select { box-sizing: border-box; width: 100%; padding: 8px; }
+		fieldset { margin: 0 0 14px; padding: 0; border: 0; }
+		.options { display: flex; gap: 16px; }
+		.options label { display: flex; align-items: center; gap: 6px; }
+		.options input { width: auto; }
+		.actions { display: flex; gap: 8px; margin-top: 20px; }
+		button { padding: 8px 14px; }
+	</style>
+</head>
+<body>
+	<main class="card">
+		<h1>Create an account</h1>
+		<p class="intro">Fill in your details to register.</p>
+		<form action="#" method="post" enctype="multipart/form-data">
+			<div class="field">
+				<label for="name">Name</label>
+				<input id="name" name="name" type="text" required>
+			</div>
+			<div class="field">
+				<label for="email">Email</label>
+				<input id="email" name="email" type="email" required>
+			</div>
+			<div class="field">
+				<label for="password">Password</label>
+				<input id="password" name="password" type="password" minlength="8" required>
+			</div>
+			<fieldset>
+				<legend>Gender</legend>
+				<div class="options">
+					<label><input type="radio" name="gender" value="male" required> Male</label>
+					<label><input type="radio" name="gender" value="female"> Female</label>
+				</div>
+			</fieldset>
+			<fieldset>
+				<legend>Hobbies</legend>
+				<div class="options">
+					<label><input type="checkbox" name="hobbies" value="reading"> Reading</label>
+					<label><input type="checkbox" name="hobbies" value="sports"> Sports</label>
+					<label><input type="checkbox" name="hobbies" value="music"> Music</label>
+				</div>
+			</fieldset>
+			<div class="field">
+				<label for="country">Country</label>
+				<select id="country" name="country" required>
+					<option value="" disabled selected>Select your country</option>
+					<option value="us">United States</option>
+					<option value="ca">Canada</option>
+					<option value="gb">United Kingdom</option>
+					<option value="au">Australia</option>
+					<option value="in">India</option>
+				</select>
+			</div>
+			<div class="field">
+				<label for="photo">Upload photo</label>
+				<input id="photo" name="photo" type="file" accept="image/*">
+			</div>
+			<div class="actions">
+				<button type="submit">Register</button>
+				<button type="reset">Reset</button>
+			</div>
+		</form>
+	</main>
+</body>
+</html>
