@@ -1,0 +1,20 @@
+<script>
+    function createCounter() {
+  let count = 0;
+
+  function increment() {
+    count++;
+    console.log(count);
+  }
+
+  return increment;
+}
+
+const increase = createCounter();
+
+increase(); // 1
+increase(); // 2
+increase(); // 3
+
+
+</script>
