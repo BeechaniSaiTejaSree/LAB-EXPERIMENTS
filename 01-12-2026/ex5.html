@@ -1,0 +1,40 @@
+<script>
+// return statement
+function square(n) {
+    return n * n;
+}
+
+document.write(square(4) + "<br>");
+
+// throw statement
+function checkAge(age) {
+    if (age < 0) {
+        throw new Error("Age cannot be negative");
+    }
+
+    return "Valid age";
+}
+
+try {
+    document.write(checkAge(-2));
+} catch (error) {
+    document.write(error.message + "<br>");
+}
+
+// largest of three numbers
+let a = 18;
+let b = 27;
+let c = 21;
+let largest;
+
+if (a >= b && a >= c) {
+    largest = a;
+} else if (b >= a && b >= c) {
+    largest = b;
+} else {
+    largest = c;
+}
+
+document.write("Largest = " + largest);
+
+</script>

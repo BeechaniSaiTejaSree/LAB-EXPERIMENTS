@@ -1,0 +1,53 @@
+<script>
+// if statement
+let mark = 72;
+
+if (mark >= 40) {
+    document.write("Pass<br>");
+}
+
+// if...else
+let age = 16;
+
+if (age >= 18) {
+    document.write("Eligible to vote<br>");
+} else {
+    document.write("Not eligible to vote<br>");
+}
+
+// else if
+let score = 86;
+
+if (score >= 90) {
+    document.write("Grade A<br>");
+} else if (score >= 75) {
+    document.write("Grade B<br>");
+} else if (score >= 60) {
+    document.write("Grade C<br>");
+} else {
+    document.write("Fail<br>");
+}
+
+// switch
+let day = 3;
+
+switch (day) {
+    case 1:
+        document.write("Monday<br>");
+        break;
+    case 2:
+        document.write("Tuesday<br>");
+        break;
+    case 3:
+        document.write("Wednesday<br>");
+        break;
+    default:
+        document.write("Invalid day<br>");
+}
+
+// ternary operator
+let temperature = 32;
+let message = temperature > 30 ? "Hot day" : "Pleasant day";
+
+document.write(message);
+</script>

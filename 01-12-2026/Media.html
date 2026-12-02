@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Media and Embedded Content</title>
+</head>
+<body>
+
+    <h1>Media and Embedded Content</h1>
+
+    <!-- Image -->
+    <h2>Image Example</h2>
+    <img src="image.jpg" alt="Student studying" width="300" height="200" loading="lazy">
+
+    <!-- Responsive Image -->
+    <h2>Responsive Image Example</h2>
+    <picture>
+        <source media="(max-width: 600px)" srcset="small.jpg">
+        <source media="(min-width: 601px)" srcset="large.jpg">
+        <img src="image.jpg" alt="Student learning" width="400" height="250">
+    </picture>
+
+    <!-- Audio -->
+    <h2>Audio Example</h2>
+    <audio controls loop preload="auto">
+        <source src="audio.wav" type="audio/wav">
+        Your browser does not support audio.
+    </audio>
+
+    <!-- Video -->
+    <h2>Video Example</h2>
+    <video controls muted loop width="400" height="250"
+           poster="poster.jpg" preload="metadata">
+        <source src="video.mp4" type="video/mp4">
+        <track src="captions.vtt" kind="captions"
+               srclang="en" label="English">
+        Your browser does not support video.
+    </video>
+
+</body>
+</html>
