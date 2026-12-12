@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML and CSS Topics</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f2f2f2;
+        }
+
+        header, nav, main, section, article, aside, footer {
+            padding: 15px;
+            margin: 10px 0;
+        }
+
+        header, footer {
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        nav {
+            background-color: lightgray;
+        }
+
+        nav a {
+            margin: 10px;
+        }
+
+        section {
+            background-color: white;
+        }
+
+        /* FLEXBOX */
+
+        .flex-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            align-content: center;
+            gap: 10px;
+            row-gap: 15px;
+            column-gap: 10px;
+        }
+
+        .flex-item {
+            background-color: lightblue;
+            padding: 20px;
+            flex: 1 1 100px;
+            flex-basis: 100px;
+        }
+
+        /* GRID */
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 100px 100px;
+            justify-items: center;
+            align-items: center;
+            justify-content: space-around;
+            align-content: space-around;
+            gap: 10px;
+            row-gap: 15px;
+            column-gap: 10px;
+        }
+
+        .grid-item {
+            background-color: lightgreen;
+            padding: 15px;
+            width: 70%;
+            text-align: center;
+        }
+
+        .grid-item:first-child {
+            grid-column: 1 / 3;
+            grid-row: 1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 1. SEMANTIC HTML5 -->
+
+    <header>
+        <h1>Semantic HTML5</h1>
+    </header>
+
+    <nav>
+        <a href="#semantic">Semantic HTML</a>
+        <a href="#media">Media</a>
+        <a href="#flexbox">Flexbox</a>
+        <a href="#grid">Grid</a>
+        <a href="#svg">SVG</a>
+    </nav>
+
+    <main>
+
+        <section id="semantic">
+            <h2>1. Semantic HTML5</h2>
+
+            <article>
+                <h3>Article</h3>
+                <p>This is an article element.</p>
+            </article>
+
+            <aside>
+                <p>This is an aside element.</p>
+            </aside>
+
+            <figure>
+                <img src="image.jpg" alt="Sample image"
+                     width="200" height="150" loading="lazy">
+                <figcaption>Sample Image</figcaption>
+            </figure>
+        </section>
+
+
+        <!-- 2. MEDIA AND EMBEDDED CONTENT -->
+
+        <section id="media">
+            <h2>2. Media and Embedded Content</h2>
+
+            <h3>Image</h3>
+            <img src="image.jpg" alt="Nature"
+                 width="200" height="150" loading="lazy">
+
+            <h3>Responsive Image</h3>
+            <picture>
+                <source media="(max-width: 600px)"
+                        srcset="small.jpg">
+                <img src="large.jpg" alt="Responsive image"
+                     width="300">
+            </picture>
+
+            <h3>Audio</h3>
+            <audio controls loop preload="metadata">
+                <source src="audio.mp3" type="audio/mpeg">
+            </audio>
+
+            <h3>Video</h3>
+            <video width="300" controls muted
+                   poster="poster.jpg" preload="metadata">
+                <source src="video.mp4" type="video/mp4">
+                <track src="subtitles.vtt"
+                       kind="subtitles" srclang="en"
+                       label="English">
+            </video>
+        </section>
+
+
+        <!-- 3. FLEXBOX -->
+
+        <section id="flexbox">
+            <h2>3. Modern CSS Layout - Flexbox</h2>
+
+            <div class="flex-container">
+
+                <div class="flex-item">Item 1</div>
+
+                <div class="flex-item">Item 2</div>
+
+                <div class="flex-item">Item 3</div>
+
+            </div>
+        </section>
+
+
+        <!-- 4. GRID -->
+
+        <section id="grid">
+            <h2>4. Modern CSS Layout - Grid</h2>
+
+            <div class="grid-container">
+
+                <div class="grid-item">Item 1</div>
+
+                <div class="grid-item">Item 2</div>
+
+                <div class="grid-item">Item 3</div>
+
+                <div class="grid-item">Item 4</div>
+
+                <div class="grid-item">Item 5</div>
+
+            </div>
+        </section>
+
+
+        <!-- 5. SVG -->
+
+        <section id="svg">
+            <h2>5. SVG</h2>
+
+            <svg width="400" height="250">
+
+                <circle cx="60" cy="60" r="40"
+                        fill="blue" stroke="black"
+                        stroke-width="2"/>
+
+                <rect x="120" y="20" width="100"
+                      height="80" fill="green"
+                      stroke="black"/>
+
+                <line x1="250" y1="20" x2="350"
+                      y2="100" stroke="red"
+                      stroke-width="4"/>
+
+                <ellipse cx="100" cy="170" rx="60"
+                         ry="30" fill="yellow"/>
+
+                <polygon points="250,140 300,200 200,200"
+                         fill="orange"/>
+
+                <polyline points="20,220 60,190 100,220"
+                          fill="none" stroke="purple"
+                          stroke-width="3"/>
+
+                <text x="200" y="230" font-size="20">
+                    SVG Graphics
+                </text>
+
+            </svg>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>HTML5, CSS Flexbox, Grid and SVG</p>
+    </footer>
+
+</body>
+</html>
