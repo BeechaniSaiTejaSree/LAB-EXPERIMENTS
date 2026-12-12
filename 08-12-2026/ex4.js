@@ -1,0 +1,23 @@
+async function getUser() {
+  try {
+    const response = await fetch(
+      "https://jsonplaceholder.typicode.com/users/1"
+    );
+
+    // fetch does not reject just because the server returns 404 or 500
+    if (!response.ok) {
+      throw new Error(`HTTP error: ${response.status}`);
+    }
+
+    const user = await response.json();
+
+    console.log("Name:", user.name);
+    console.log("Email:", user.email);
+    console.log("City:", user.address.city);
+
+  } catch (error) {
+    console.error("Could not load user:", error.message);
+  }
+}
+
+getUser();
